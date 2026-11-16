@@ -23,6 +23,7 @@ vim.o.autoindent = true
 vim.o.autochdir = true
 vim.g.yankring_clipboard_monitor = 0
 vim.o.foldenable = false
+vim.opt.scrolloff = 8
 
 -- mappings
 map("n", "<Tab>", "==")
