@@ -72,6 +72,14 @@ nxu() {
         nix flake update
     )
 }
+nxuu() {
+    (
+    DOTS="$HOME/github/dotfiles"
+    cd "$DOTS"
+    alejandra -cq "$DOTS" &&
+        nix flake update nixpkgs-unstable
+    )
+}
 alias nxq='nix-env -qa | fzf'
 alias nxg='nix-collect-garbage --delete-old &&
            sudo nix-collect-garbage --delete-old'
