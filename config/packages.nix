@@ -108,4 +108,5 @@ with pkgs; [
   zoxide
   # unstable packages
   nixpkgs-unstable.codex
+  nixpkgs-unstable.claude-code
 ]

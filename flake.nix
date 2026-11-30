@@ -7,7 +7,10 @@
   outputs = inputs @ {home-manager, ...}: {
     nixosConfigurations = let
       systemArch = "x86_64-linux";
-      nixpkgs-unstable = inputs.nixpkgs-unstable.legacyPackages.${systemArch};
+      nixpkgs-unstable = import inputs.nixpkgs-unstable {
+        system = systemArch;
+        config.allowUnfree = true;
+      };
       homeManager = {
         imports = [
           home-manager.nixosModules.home-manager
