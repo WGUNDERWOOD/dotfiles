@@ -45,6 +45,7 @@ for input in "${inputs[@]}"; do
         "$dir"/*.out \
         "$dir"/*.pytxcode \
         "$dir"/*.run.xml \
+        "$dir"/*-SAVE-ERROR \
         "$dir"/*.sha256 \
         "$dir"/*.snm \
         "$dir"/*.synctex.gz \
