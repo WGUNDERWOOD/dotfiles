@@ -1,7 +1,7 @@
 {pkgs ? import <nixpkgs> {}}:
 pkgs.writeShellApplication {
   name = "pdf-insert-blank-pages";
-  runtimeInputs = with pkgs; [coreutils pdftk texlive.combined.scheme-full];
+  runtimeInputs = with pkgs; [coreutils pdftk texliveFull];
   text = ''
     # get directory names
     current_dir="$(pwd)"

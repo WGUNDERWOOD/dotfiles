@@ -86,7 +86,7 @@ with pkgs; [
   spotify-player
   starship
   swaylock
-  texlive.combined.scheme-full
+  texliveFull
   tldr
   todoist
   tree-sitter

@@ -2,7 +2,7 @@
 pkgs.writeShellApplication {
   name = "tex-build";
   runtimeInputs = with pkgs; [
-    texlive.combined.scheme-full
+    texliveFull
   ];
   text = builtins.readFile ./tex-build.sh;
 }
