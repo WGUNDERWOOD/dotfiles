@@ -101,7 +101,7 @@
 
   # packages
   nixpkgs.config.allowUnfree = true;
-  nix.settings.experimental-features = "nix-command flakes";
+  nix.settings.experimental-features = ["nix-command" "flakes"];
   environment.systemPackages =
     (import ./packages.nix {inherit pkgs nixpkgs-unstable;})
     ++ (import ../programs/programs.nix pkgs);

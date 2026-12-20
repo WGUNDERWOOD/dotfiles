@@ -66,7 +66,6 @@ with pkgs; [
   playerctl
   pngquant
   poppler-utils
-  pplatex
   procps
   procs
   pulseaudio
