@@ -1,12 +1,12 @@
 # exa
-alias l='exa --classify'
-alias lg='exa --all --long --git --git-ignore --classify'
-alias ltg='exa --long --tree --git --git-ignore --classify'
-alias lt='exa --all --long --sort newest --classify'
-alias ltt='exa --tree --classify'
-alias ll='exa --all --long --git --classify'
-alias lz='exa --all --long --git --sort size --classify'
-alias lrz='fd -tf -X exa --long --sort size --classify'
+alias l='exa --classify=auto'
+alias lg='exa --all --long --git --git-ignore --classify=auto'
+alias ltg='exa --long --tree --git --git-ignore --classify=auto'
+alias lt='exa --all --long --sort newest --classify=auto'
+alias ltt='exa --tree --classify=auto'
+alias ll='exa --all --long --git --classify=auto'
+alias lz='exa --all --long --git --sort size --classify=auto'
+alias lrz='fd -tf -X exa --long --sort size --classify=auto'
 alias lrc='ls -AiR1U ./ |
            sed -rn \
            "/^[./]/{h;n;};G; s|^ *([0-9][0-9]*)[^0-9][^/]*([~./].*):|\1:\2|p" |
