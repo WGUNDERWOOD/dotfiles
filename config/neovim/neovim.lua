@@ -78,6 +78,7 @@ vim.cmd("match ExtraWhitespace /\\s\\+$/")
 -- cursor
 vim.o.cursorline = true
 vim.cmd("hi CursorLine guibg=#242438")
+vim.cmd("hi LineNr guifg=#585b70")
 vim.cmd("hi CursorLineNr guifg=#6c7086 gui=bold")
 vim.cmd("set guicursor+=a:blinkwait300-blinkon200-blinkoff150")
 
