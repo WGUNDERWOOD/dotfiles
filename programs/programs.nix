@@ -27,7 +27,6 @@ with pkgs; [
   (callPackage ./tex-build/tex-build.nix {})
   (callPackage ./tex-check/tex-check.nix {})
   (callPackage ./tex-clean/tex-clean.nix {})
-  (callPackage ./tex-fmt.nix {})
   (callPackage ./todo-finder/todo-finder.nix {})
   (callPackage ./zathura-fuzzy.nix {})
 ]

@@ -108,4 +108,5 @@ with pkgs; [
   # unstable packages
   nixpkgs-unstable.codex
   nixpkgs-unstable.claude-code
+  nixpkgs-unstable.tex-fmt
 ]
